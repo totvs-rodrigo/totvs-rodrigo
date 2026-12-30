@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/swing.gif" alt="Herói aracnídeo percorrendo uma grade de contribuições e deixando um rastro de teia" width="100%" />
+<img src="assets/swing.gif" alt="Herói aracnídeo balançando pelo espaço, da esquerda para a direita, preso à sua teia" width="100%" />
 
 # Olá, eu sou Rodrigo José dos Santos Marques 👋
 
