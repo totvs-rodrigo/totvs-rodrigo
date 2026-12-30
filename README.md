@@ -4,7 +4,7 @@
 
 # Olá, eu sou Rodrigo José dos Santos Marques 👋
 
-### Engenheiro de Computação · Analista Técnico na TOTVS
+### Engenheiro de Computação · Analista na TOTVS
 
 Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. Na TOTVS Brasil Nordeste, atuo em projetos com Fluig e integrações com RM e Protheus, conectando sistemas por APIs REST e SOAP e traduzindo regras de negócio em soluções para clientes.
 
@@ -14,7 +14,7 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 
 ## 🧑‍💻 Sobre mim
 
-- 💼 Analista Técnico na **TOTVS Brasil Nordeste** desde 2022
+- 💼 Analista na **TOTVS Brasil Nordeste** desde 2022
 - 🎓 Bacharel em Engenharia da Computação pela **UNIFOR**
 - 🔗 Experiência com integração de sistemas e atendimento técnico a clientes
 
