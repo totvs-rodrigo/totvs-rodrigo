@@ -20,8 +20,6 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 - 💼 Analista Técnico na **TOTVS Brasil Nordeste** desde 2022
 - 🎓 Bacharel em Engenharia da Computação pela **UNIFOR**
 - 🔗 Experiência com integração de sistemas e atendimento técnico a clientes
-- 🌎 Inglês avançado e espanhol básico
-- 🕷️ Fã do universo do Homem-Aranha
 
 ## 🛠️ Tecnologias
 
