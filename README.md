@@ -44,11 +44,3 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=totvs-rodrigo&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
 
 </div>
-
----
-
-<div align="center">
-
-*Com grandes poderes vêm grandes responsabilidades.* 🕸️
-
-</div>
