@@ -8,9 +8,6 @@
 
 Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. Na TOTVS Brasil Nordeste, atuo em projetos com Fluig e integrações com RM e Protheus, conectando sistemas por APIs REST e SOAP e traduzindo regras de negócio em soluções para clientes.
 
-[![GitHub](https://img.shields.io/badge/GitHub-totvs--rodrigo-181717?style=for-the-badge&logo=github)](https://github.com/totvs-rodrigo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Marques-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rodrigo-marques-47774518a/)
-
 </div>
 
 ---
@@ -20,8 +17,6 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 - 💼 Analista Técnico na **TOTVS Brasil Nordeste** desde 2022
 - 🎓 Bacharel em Engenharia da Computação pela **UNIFOR**
 - 🔗 Experiência com integração de sistemas e atendimento técnico a clientes
-- 🌎 Inglês avançado e espanhol básico
-- 🕷️ Fã do universo do Homem-Aranha
 
 ## 🛠️ Tecnologias
 
@@ -42,13 +37,5 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 
 ![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=totvs-rodrigo&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=totvs-rodrigo&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
-
-</div>
-
----
-
-<div align="center">
-
-*Com grandes poderes vêm grandes responsabilidades.* 🕸️
 
 </div>
