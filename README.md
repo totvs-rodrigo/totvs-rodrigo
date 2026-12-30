@@ -10,6 +10,10 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 
 ---
 
+<div align="center">
+  <img src="assets/swing.gif" alt="Herói aracnídeo balançando pelo espaço, da esquerda para a direita, preso à sua teia" width="100%" />
+</div>
+
 ## 🧑‍💻 Sobre mim
 
 - 💼 Analista na **TOTVS Brasil Nordeste** desde 2022
@@ -36,8 +40,4 @@ Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. 
 ![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=totvs-rodrigo&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br)
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=totvs-rodrigo&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br)
 
-</div>
-
-<div align="center">
-  <img src="assets/swing.gif" alt="Herói aracnídeo balançando pelo espaço, da esquerda para a direita, preso à sua teia" width="100%" />
 </div>
