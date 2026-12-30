@@ -8,9 +8,6 @@
 
 Tenho mais de 7 anos de experiência em desenvolvimento e análise de software. Na TOTVS Brasil Nordeste, atuo em projetos com Fluig e integrações com RM e Protheus, conectando sistemas por APIs REST e SOAP e traduzindo regras de negócio em soluções para clientes.
 
-[![GitHub](https://img.shields.io/badge/GitHub-totvs--rodrigo-181717?style=for-the-badge&logo=github)](https://github.com/totvs-rodrigo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Marques-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rodrigo-marques-47774518a/)
-
 </div>
 
 ---
