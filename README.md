@@ -2,7 +2,7 @@
 
 <img src="assets/swing.gif" alt="Herói aracnídeo balançando pelo espaço, da esquerda para a direita, preso à sua teia" width="100%" />
 
-# Olá, eu sou Rodrigo José dos Santos Marques 👋
+# Olá, eu sou Rodrigo Marques 👋
 
 ### Engenheiro de Computação · Analista na TOTVS
 
